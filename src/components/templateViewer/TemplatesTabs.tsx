@@ -21,14 +21,14 @@ export default function TemplatesTabs() {
           baseUrl="https://stepanov.pixlpark.ru"
         />
       </TabItem>
-      <TabItem value="Yulia" label="Юлия Сорокина">
-        <TemplateViewer 
-          baseUrl="https://sorokina.pixlpark.ru"
-        />
-      </TabItem>
       <TabItem value="Natalya" label="Наталья Столярова">
         <TemplateViewer 
           baseUrl="https://natalybook.pixlpark.ru"
+        />
+      </TabItem>
+      <TabItem value="Yulia" label="Юлия Сорокина">
+        <TemplateViewer 
+          baseUrl="https://sorokina.pixlpark.ru"
         />
       </TabItem>
       <TabItem value="Oksana" label="Оксана Михайлова">
